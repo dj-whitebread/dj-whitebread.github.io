@@ -84,11 +84,20 @@ def post_dirs(selected: list[str]) -> list[Path]:
     return sorted({p.parent for p in PHOTOS_DIR.rglob("*") if p.suffix.lower() in CONTENT_TYPES})
 
 
+def strip_front_matter_comments(text: str) -> str:
+    """Drop YAML comment lines (e.g. the archetype's example image) from front matter."""
+    m = re.match(r"---\n(.*?\n)---\n", text, re.S)
+    if not m:
+        return text
+    fm = re.sub(r"^[ \t]*#.*\n", "", m.group(1), flags=re.M)
+    return f"---\n{fm}---\n{text[m.end():]}"
+
+
 def referenced_images() -> dict[str, set[str]]:
     """{post path: {image filenames}} for relative image references in posts."""
     refs: dict[str, set[str]] = {}
     for md in CONTENT_DIR.rglob("index.md"):
-        text = md.read_text()
+        text = strip_front_matter_comments(md.read_text())
         names = MD_IMAGE.findall(text) + COVER_IMAGE.findall(text)
         names = {n.removeprefix("./") for n in names if not re.match(r"^(https?:)?//|^/", n)}
         if names:
