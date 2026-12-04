@@ -2,13 +2,13 @@
 title: "Tour Du Mont Blanc here we come!"
 date: 2024-07-19
 cover:
-  image: "images/IMG_4574.jpeg"
+  image: "IMG_4574.jpeg"
   hiddenInSingle: true
 categories: ["Travel"]
 tags: ["tour-du-mont-blanc", "hiking", "europe", "cats"]
 ---
 
-\[caption id="" align="alignnone" width="4032"\]![ Henri (the black one) and GiGi (the gray one) relax in a rare moment of snuggling that didn’t lead to fighting. We’ll miss our kitties on our trip, but they’re in good hands! ](images/IMG_4574.jpeg) Henri (the black one) and GiGi (the gray one) relax in a rare moment of snuggling that didn’t lead to fighting. We’ll miss our kitties on our trip, but they’re in good hands! \[/caption\]
+\[caption id="" align="alignnone" width="4032"\]![ Henri (the black one) and GiGi (the gray one) relax in a rare moment of snuggling that didn’t lead to fighting. We’ll miss our kitties on our trip, but they’re in good hands! ](IMG_4574.jpeg) Henri (the black one) and GiGi (the gray one) relax in a rare moment of snuggling that didn’t lead to fighting. We’ll miss our kitties on our trip, but they’re in good hands! \[/caption\]
 
 Well, it’s been a while. Looking at the previous post - goals for 2020 - a few things may have happened since then. But this isn’t the post to get into any of that. I’m here to talk about something that Carrie and I are very excited about: hiking the Tour Du Mont Blanc (TMB)!
 

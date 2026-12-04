@@ -7,9 +7,9 @@ tags: ["kayak", "fishing", "austin"]
 
 I will post a recap of NI Connect over on LinkedIn, but with that in the rearview mirror, and us heading back to Baton Rouge next weekend, Sunday was the one chance I was going to have get out on the kayak.
 
-![](images/IMG_5887.jpeg)
+![](IMG_5887.jpeg)
 
-![](images/IMG_5891.jpeg)
+![](IMG_5891.jpeg)
 
 I headed over to Water E. Long lake (also known as Decker lake). It’s been lowered to work on the dam, so there’s no “big” boats out there, and it’s apparently one of the big kayak fishing places in town. I probably got out on the water finally around 9:30 or 10.
 

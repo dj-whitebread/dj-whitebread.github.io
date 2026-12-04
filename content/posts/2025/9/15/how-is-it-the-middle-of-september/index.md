@@ -7,7 +7,7 @@ tags: ["work", "football"]
 
 Wow, I was recapping our trip in the beginning of July and now it’s mid September? The last four weeks have been great from an exercise and nutrition point of view. And now I find myself in Ankara, Turkey!
 
-![](images/IMG_0993.jpg)
+![](IMG_0993.jpg)
 
 This time of year really is my favorite. As soon as Labor Day passes, college football starts up, and we can start envisioning days that aren’t brutally hot.
 

@@ -9,9 +9,9 @@ I had the best of plans to get out on the water in my kayak to do some fishing, 
 
 I didn’t get anything near the park on a variety of baits. I finally ventured out a bit and found these two in some pretty shallow water.
 
-![](images/IMG_1076.jpeg)
+![](IMG_1076.jpeg)
 
-![](images/IMG_1077.jpeg)
+![](IMG_1077.jpeg)
 
 Neither were very big, probably 1.5 lbs or so. I thought I had something going as I caught both on a drop shot with pink in the lure. But as I hit several spots on the way in with the same lures I got no bites at all.
 

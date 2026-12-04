@@ -2,7 +2,7 @@
 title: "Writing, exercise, and what the heck happened to the country?"
 date: 2017-02-02
 cover:
-  image: "images/IMG_3923.jpg"
+  image: "IMG_3923.jpg"
 categories: ["Life"]
 tags: ["weight-loss", "site-news"]
 ---
@@ -11,9 +11,9 @@ It's been a while since I fired up the ol'blog. November of 2015, in fact. Ah, t
 
 But alas, things have changed, and every piece of news coming from the new administration causes me more anxiety. I can't ignore it, but I have to do what I can to not let it consume me. I can try and make my little part of the world a better place. So on to the nice things.
 
-![](images/image-asset.jpeg)
+![](image-asset.jpeg)
 
-![](images/image-asset.jpeg)
+![](image-asset.jpeg)
 
 First off: Pens! Nice Paper! Writing things by hand! I have always had an interest in fountain pens. In fact, Carrie gave me a pen for our wedding. I loved that pen–it unfortunately got stolen. But there is something so pleasant about writing with a fountain pen on high-quality paper. You don't have to use much pressure, and the pen just glides across the paper. 
 
@@ -39,4 +39,4 @@ So that's where I'm at. When I look out and see so much hate, so much fear, and 
 
 Spread love - Whitebread
 
-![](images/image-asset.jpeg)
+![](image-asset.jpeg)

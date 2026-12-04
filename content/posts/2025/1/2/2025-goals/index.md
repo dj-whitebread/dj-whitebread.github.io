@@ -5,7 +5,7 @@ categories: ["Life"]
 tags: ["goals", "weight-loss", "running", "kayak"]
 ---
 
-\[caption id="" align="alignnone" width="4032"\]![ Me in front of a palace in Vienna, Austria. I was lucky enough to get to go on a quick trip to Austria for work this year. ](images/IMG_5366.jpeg) Me in front of a palace in Vienna, Austria. I was lucky enough to get to go on a quick trip to Austria for work this year. \[/caption\]
+\[caption id="" align="alignnone" width="4032"\]![ Me in front of a palace in Vienna, Austria. I was lucky enough to get to go on a quick trip to Austria for work this year. ](IMG_5366.jpeg) Me in front of a palace in Vienna, Austria. I was lucky enough to get to go on a quick trip to Austria for work this year. \[/caption\]
 
 While November of 2024 didn’t exactly pan out like I was hoping, I want to make sure that I set goals for 2025 to try to improve myself. I can’t control a lot of things in this world. But I can control me, and I want to end 2025 in a better state than I started it.
 
@@ -20,10 +20,10 @@ While November of 2024 didn’t exactly pan out like I was hoping, I want to mak
 5. **Spend more time reading** \- I really do like to read, I just find it hard to make time for it. Carrie and I have talked about setting aside some time each week to read as opposed to watching random stuff on TV, and I like this idea. I think I need to start to read more non-fiction. I’m not going to set a book goal or anything like that. I just want to spend a little bit of time consistently not staring at a screen, but still learning and being entertained.
     
 
-\[caption id="" align="alignnone" width="2316"\]![ Carrie and I in front of the NY Public Library. So glad we got to make a quick trip to NJ and NYC in December! ](images/IMG_5535.jpeg) Carrie and I in front of the NY Public Library. So glad we got to make a quick trip to NJ and NYC in December! \[/caption\]
+\[caption id="" align="alignnone" width="2316"\]![ Carrie and I in front of the NY Public Library. So glad we got to make a quick trip to NJ and NYC in December! ](IMG_5535.jpeg) Carrie and I in front of the NY Public Library. So glad we got to make a quick trip to NJ and NYC in December! \[/caption\]
 
 So that’s this year’s goals. I would say some more general goals would be making sure we travel, see our friends and family, and do more things in the two cities that we live in. Life is short, and I’m definitely at the point where I just want to seize it.
 
 I hope everybody has a great 2025.
 
-\[caption id="" align="alignnone" width="5712"\]![ Henri and Gigi in a rare moment of being snuggly. ](images/IMG_5583.jpeg) Henri and Gigi in a rare moment of being snuggly. \[/caption\]
+\[caption id="" align="alignnone" width="5712"\]![ Henri and Gigi in a rare moment of being snuggly. ](IMG_5583.jpeg) Henri and Gigi in a rare moment of being snuggly. \[/caption\]

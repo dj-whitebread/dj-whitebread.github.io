@@ -11,8 +11,8 @@ They did! So since there is a $15-minimum-order rule, my coworker said to get hi
 
 Once the items were on their way, I got to watch a little purple dot on my phone drive around Austin with my package. When it was here, the delivery person called me, and I went downstairs to meet her, and lo and behold there were our drives in Amazon's frustration-free packaging. Pretty amazing, and free to Prime members. I highly recommend it.
 
-![](images/image-asset.jpeg)
+![](image-asset.jpeg)
 
-![](images/image-asset.jpeg)
+![](image-asset.jpeg)
 
-![](images/image-asset.jpeg)
+![](image-asset.jpeg)

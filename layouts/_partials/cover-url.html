@@ -1,0 +1,7 @@
+{{- /* Returns the absolute URL of a page's cover.image, resolving post images
+       to the photo host (see post-image.html). Used by the head templates. */ -}}
+{{- $url := .Params.cover.image | absURL }}
+{{- with partial "post-image.html" (dict "page" . "name" .Params.cover.image) }}
+  {{- $url = .url | absURL }}
+{{- end }}
+{{- return $url }}

@@ -2,7 +2,7 @@
 title: "Here we are..."
 date: 2019-12-31
 cover:
-  image: "images/3237D8C5-C506-419D-BA89-EC818338D34B.jpg"
+  image: "3237D8C5-C506-419D-BA89-EC818338D34B.jpg"
   hiddenInSingle: true
 categories: ["Life"]
 tags: ["year-in-review", "cats", "golf", "running", "mardi-gras"]
@@ -16,20 +16,20 @@ There were good things this year as well. I got glasses. We had a great time goi
 
 So while there was sadness this year, there was also joy and hope. Here’s to a great 2020!
 
-![](images/2EACBEA1-3A6F-405D-B30E-90057A833960.jpg)
+![](2EACBEA1-3A6F-405D-B30E-90057A833960.jpg)
 
-![](images/B55DF5BC-A70E-4DE3-9858-368D914911B5.jpg)
+![](B55DF5BC-A70E-4DE3-9858-368D914911B5.jpg)
 
-![](images/IMG_1672.jpg)
+![](IMG_1672.jpg)
 
-![](images/IMG_0217.jpg)
+![](IMG_0217.jpg)
 
-![](images/IMG_0378.jpg)
+![](IMG_0378.jpg)
 
-![](images/IMG_0097.jpg)
+![](IMG_0097.jpg)
 
-![](images/FF105FDC-E070-4AF0-AC59-820E1BB29C8A.jpg)
+![](FF105FDC-E070-4AF0-AC59-820E1BB29C8A.jpg)
 
-![](images/55F65BDB-9633-4A66-AAB8-6A14BDC7F0F3.jpg)
+![](55F65BDB-9633-4A66-AAB8-6A14BDC7F0F3.jpg)
 
-![](images/3237D8C5-C506-419D-BA89-EC818338D34B.jpg)
+![](3237D8C5-C506-419D-BA89-EC818338D34B.jpg)

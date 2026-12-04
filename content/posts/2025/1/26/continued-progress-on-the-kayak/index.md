@@ -5,7 +5,7 @@ categories: ["Outdoors"]
 tags: ["kayak", "kayak-rigging"]
 ---
 
-![](images/IMG_5643.jpeg)
+![](IMG_5643.jpeg)
 
 One big step taken this weekend which is I got the crossbars and cradles put on the Bronco Sport. These are the Yakima cross bars with their Big Catch cradles - the only kayak mount that is actually rated to hold modern fishing kayaks. It’s nice as well because it came with all the straps necessary to secure the kayak. I think I will have to adjust the cross bars a little to get as much distance as possible between them, but that’s an easy fix. I want to give a huge thanks to [The Rack Shop](https://therackshop.com). I showed up at 1:30, with them closing at 2, hoping to just make an appointment, and my man went ahead and stayed and got it installed on the spot. Amazing! If you need any sort of rack or accessories, go check them out!
 

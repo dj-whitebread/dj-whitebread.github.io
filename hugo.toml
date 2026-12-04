@@ -25,8 +25,9 @@ buildExpired = false
   ShowRssButtonInSectionTermList = true
   ShowToc = true
 
-  # Album photos are hosted on Cloudflare R2 (see scripts/publish_album.py).
-  [params.albums]
+  # Album and post photos are hosted on Cloudflare R2
+  # (see scripts/publish_album.py and scripts/publish_post_images.py).
+  [params.photos]
     baseURL = 'https://photos.djwhitebread.com'
 
   [params.label]

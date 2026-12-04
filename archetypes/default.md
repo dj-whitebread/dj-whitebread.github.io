@@ -6,4 +6,9 @@ draft: true
 categories: []
 # Specific lowercase-hyphenated tags; reuse existing ones from /tags/ where possible.
 tags: []
+# Images: put originals in photos/posts/<this post's path>/, reference them by
+# filename (![caption](beach.jpg) or a cover image like below), then run
+# scripts/publish_post_images.py <this post's path> to upload them to R2.
+# cover:
+#   image: "beach.jpg"
 ---

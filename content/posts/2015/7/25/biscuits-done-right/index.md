@@ -2,7 +2,7 @@
 title: "Biscuits done right"
 date: 2015-07-25
 cover:
-  image: "images/img.jpg"
+  image: "img.jpg"
   hiddenInSingle: true
 categories: ["Food"]
 tags: ["baking", "biscuits", "breakfast"]
@@ -12,15 +12,15 @@ I'm not sure if people remember my [biscuit fail post](http://djwhitebread.com/b
 
 I used a combination of white wheat, AP, and rye flour. Instead of the yogurt that I normally put in I used buttermilk.
 
-![](images/image-asset.jpeg)
+![](image-asset.jpeg)
 
-![](images/image-asset.jpeg)
+![](image-asset.jpeg)
 
 This time I sifted the flours, baking powder, and baking soda together (not pictured). I found it made smoother crumb in the finished biscuit. I also remembered the butter this time! Very key ingredient. I made a few sunny side up eggs to go with, and had a nice breakfast.
 
-![](images/image-asset.jpeg)
+![](image-asset.jpeg)
 
-![](images/image-asset.jpeg)
+![](image-asset.jpeg)
 
 The recipe is below:
 

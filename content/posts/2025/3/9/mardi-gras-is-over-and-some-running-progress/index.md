@@ -5,7 +5,7 @@ categories: ["Life"]
 tags: ["mardi-gras", "new-orleans", "running"]
 ---
 
-\[caption id="" align="alignnone" width="5712"\]![ One of the floats in Orpheus ](images/IMG_5734.jpeg) One of the floats in Orpheus \[/caption\]
+\[caption id="" align="alignnone" width="5712"\]![ One of the floats in Orpheus ](IMG_5734.jpeg) One of the floats in Orpheus \[/caption\]
 
 Mardi Gras was this week, and as always we had a wonderful time. The parades with their floats and marching bands are always cool to see, but the best part is getting to spend that much time with all our friends.
 

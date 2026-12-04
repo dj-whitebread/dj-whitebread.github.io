@@ -15,8 +15,8 @@ The water in the butter turns to steam, and that steam pushes the biscuit dough 
 
 You know what happens when you don't put butter in your biscuit? This:
 
-![](images/fail_biscuit.jpg)
+![](fail_biscuit.jpg)
 
 You get little dried-out hockey puck biscuits. They were gross, and sat like a lead weight. Sigh. I should have realized something wasn't quite right when I put them on the tray and I was 1.5 biscuits short of my usual amount. Carrie told me I had to post about this because people love posts about failure. So to not end on such a low note, here's a picture of Pierre:
 
-![](images/image-asset.jpeg)
+![](image-asset.jpeg)

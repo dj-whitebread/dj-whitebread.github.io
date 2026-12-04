@@ -5,7 +5,7 @@ categories: ["Life"]
 tags: ["baton-rouge"]
 ---
 
-![](images/IMG_5918.jpg)
+![](IMG_5918.jpg)
 
 I’ve told people before that one of the things that I forget I miss about Baton Rouge and south Louisiana in general is the trees.
 

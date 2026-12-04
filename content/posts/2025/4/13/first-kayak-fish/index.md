@@ -5,11 +5,11 @@ categories: ["Outdoors"]
 tags: ["kayak", "fishing", "austin"]
 ---
 
-![](images/IMG_5838.jpeg)
+![](IMG_5838.jpeg)
 
-![](images/IMG_5839.jpeg)
+![](IMG_5839.jpeg)
 
-![](images/IMG_5840.jpeg)
+![](IMG_5840.jpeg)
 
 I went out on Lake Austin this morning as this is probably the only day in April I will be able to get out there between Easter and NI Connect. And the best part… I caught the first fish in the kayak! The skunk is off! I mean, they weren’t giants, but it was great to actually get bites and get them in the boat.
 

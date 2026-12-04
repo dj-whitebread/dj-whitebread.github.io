@@ -11,21 +11,21 @@ I took the opportunity after Mardi Gras until we went back to Baton Rouge in Jun
 
 While we were in Baton Rouge in June I had to travel to India for work. It was a lot of traveling for a short stay in India, but it was a great trip. I went through Singapore on the way there and back, and it's always good to see a new place. As always, the food in India is amazing, and I also got to get some great Cantonese food in Singapore. A few pictures from the trip are below. 
 
-![](images/IMG_1626.jpeg)
+![](IMG_1626.jpeg)
 
-![](images/IMG_1633.jpeg)
+![](IMG_1633.jpeg)
 
-![](images/IMG_1635.jpeg)
+![](IMG_1635.jpeg)
 
-![](images/IMG_1649.jpeg)
+![](IMG_1649.jpeg)
 
-![](images/IMG_1654.jpeg)
+![](IMG_1654.jpeg)
 
 When we got back to Austin we had our July 4th holiday at work, and then the following week I headed up to Vermont to go fishing with a friend of mine from grad school. It was beautiful up there, and we had a great time fishing. We caught a ton of fish, and it was great to get a break from the heat. 
 
-![](images/IMG_1423.jpeg)
+![](IMG_1423.jpeg)
 
-![](images/IMG_2574.jpeg)
+![](IMG_2574.jpeg)
 
 We don't have a lot going on between now and Labor Day. Excited to get into a routine for a few weeks. I do hope to get out on my kayak once or twice this summer, and I need to start getting my mileage up with the running. 
 

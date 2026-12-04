@@ -5,7 +5,7 @@ categories: ["Life"]
 tags: ["work", "running"]
 ---
 
-\[caption id="" align="alignnone" width="4032"\]![ Carrie and I at Sherwood Forrest Faire ](images/IMG_5848.jpeg) Carrie and I at Sherwood Forrest Faire \[/caption\]
+\[caption id="" align="alignnone" width="4032"\]![ Carrie and I at Sherwood Forrest Faire ](IMG_5848.jpeg) Carrie and I at Sherwood Forrest Faire \[/caption\]
 
 We had a great weekend. Friday I flew back from a work trip. I managed to keep myself from getting stranded in Denver by switching to an itinerary through Houston while I was literally on the plane that had gotten delayed going to Denver. Thanks, United Premier 1k service line!
 

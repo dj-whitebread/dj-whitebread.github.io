@@ -1,0 +1,46 @@
+{{- /*
+  Resolves an image referenced by a blog post (a markdown image or
+  cover.image) to a dict { "url", "width", "height" }, or false if the image
+  isn't published. Width/height are 0 when unknown.
+
+  Relative filenames resolve to <params.photos.baseURL>/posts/<post path>/<name>,
+  using data/post_images.json written by scripts/publish_post_images.py.
+  Absolute URLs, site-rooted paths, and page bundle resources pass through.
+
+  Context: dict "page" (the post) "name" (the reference, e.g. "beach.jpg").
+*/ -}}
+{{- $page := .page }}
+{{- $name := .name }}
+{{- $u := urls.Parse $name }}
+{{- $result := false }}
+{{- if or $u.IsAbs (hasPrefix $name "/") }}
+  {{- $result = dict "url" $name "width" 0 "height" 0 }}
+{{- else }}
+  {{- $file := strings.TrimPrefix "./" $u.Path }}
+  {{- $suffix := "" }}
+  {{- with $u.RawQuery }}{{ $suffix = printf "?%s" . }}{{ end }}
+  {{- with $u.Fragment }}{{ $suffix = printf "%s#%s" $suffix . }}{{ end }}
+  {{- with $page.Resources.Get $file }}
+    {{- $result = dict "url" (printf "%s%s" .RelPermalink $suffix) "width" 0 "height" 0 }}
+  {{- else }}
+    {{- $post := "" }}
+    {{- with $page.File }}
+      {{- $post = strings.TrimSuffix "/" (strings.TrimPrefix "posts/" (replace .Dir "\\" "/")) }}
+    {{- end }}
+    {{- $img := false }}
+    {{- with index hugo.Data.post_images $post }}{{ $img = index . $file }}{{ end }}
+    {{- if $img }}
+      {{- $base := strings.TrimSuffix "/" site.Params.photos.baseURL }}
+      {{- $result = dict
+        "url" (printf "%s/posts/%s/%s%s" $base $post $file $suffix)
+        "width" $img.width
+        "height" $img.height
+      }}
+    {{- else }}
+      {{- $msg := printf "%s: image %q is not published. Put it in photos/posts/%s/ and run scripts/publish_post_images.py %s"
+        (or $page.File.Path $page.Path) $file $post $post }}
+      {{- if hugo.IsServer }}{{ warnf "%s" $msg }}{{ else }}{{ errorf "%s" $msg }}{{ end }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+{{- return $result }}

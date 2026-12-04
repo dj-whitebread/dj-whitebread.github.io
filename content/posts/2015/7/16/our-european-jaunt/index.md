@@ -2,7 +2,7 @@
 title: "Our European Jaunt"
 date: 2015-07-17
 cover:
-  image: "images/img.jpg"
+  image: "img.jpg"
 categories: ["Travel"]
 tags: ["europe"]
 ---
@@ -11,11 +11,11 @@ First of all, we had a great time. We stayed busy, and it was incredibly hot in 
 
 I really wanted to get this post out of the way so that I wouldn't be stuck in posting. That seems to be how it always happens. You have something you want to write about, and you put off writing about it because it was a big deal, and then you never write anything else. I did not want that to happen.
 
-![](images/image-asset.jpeg)
+![](image-asset.jpeg)
 
-![](images/image-asset.jpeg)
+![](image-asset.jpeg)
 
-![](images/image-asset.jpeg)
+![](image-asset.jpeg)
 
 A few observations from Paris:
 
@@ -26,11 +26,11 @@ A few observations from Paris:
 - The pastries... now that's how a pain au chocolat should be. So much delicious butter.
 - Rose is amazing, and you can get an amazing bottle under €10.
 
-![](images/image-asset.jpeg)
+![](image-asset.jpeg)
 
 We also spent some time in the Netherlands, and that is a place that Carrie and I both really dig. The Dutch always are a great people, and any place that is bike centric is just amazing.
 
-![](images/image-asset.jpeg)
+![](image-asset.jpeg)
 
 Zurich was a new place for both of us, and I dug it. It was much smaller than I was expecting. The public transit is absolutely fantastic, and everybody, rich and poor, uses it. Since it was still pretty hot there, we went down to the lake with Allen and Nathalie for a swim, and that was a blast. I'd definitely like to go back there when it is cooler and clearer and go see the Alps.
 

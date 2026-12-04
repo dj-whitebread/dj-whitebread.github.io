@@ -4,6 +4,14 @@ public/
 resources/_gen/
 .vscode/
 
-# Original album photos (published to Cloudflare R2 via scripts/publish_album.py)
+# Original photos: albums/ (scripts/publish_album.py) and posts/ (scripts/publish_post_images.py), served from Cloudflare R2
 /photos/
 .env
+# Images belong in photos/, never in content/
+/content/**/*.[jJ][pP][gG]
+/content/**/*.[jJ][pP][eE][gG]
+/content/**/*.[pP][nN][gG]
+/content/**/*.[gG][iI][fF]
+/content/**/*.[wW][eE][bB][pP]
+/content/**/*.[hH][eE][iI][cC]
+__pycache__/

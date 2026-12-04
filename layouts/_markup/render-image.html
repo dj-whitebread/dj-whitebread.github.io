@@ -1,0 +1,25 @@
+{{- /* Overrides PaperMod's image render hook to serve post images from the
+       photo host (see _partials/post-image.html) with intrinsic dimensions. */ -}}
+{{- $src := .Destination }}
+{{- $width := 0 }}
+{{- $height := 0 }}
+{{- with partial "post-image.html" (dict "page" .PageInner "name" .Destination) }}
+  {{- $src = .url }}
+  {{- $width = .width }}
+  {{- $height = .height }}
+{{- end }}
+{{- $attributes := merge .Attributes (dict
+  "alt" .Text
+  "src" $src
+  "title" (.Title | transform.HTMLEscape)
+  "loading" "lazy"
+  "width" (cond (gt $width 0) (string $width) "")
+  "height" (cond (gt $height 0) (string $height) "")
+) -}}
+<img
+  {{- range $k, $v := $attributes -}}
+    {{- if $v -}}
+      {{- printf " %s=%q" $k $v | safeHTMLAttr -}}
+    {{- end -}}
+  {{- end -}}>
+{{- /**/ -}}

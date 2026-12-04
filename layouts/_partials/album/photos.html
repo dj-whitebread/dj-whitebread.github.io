@@ -4,15 +4,15 @@
   `album` front matter param, defaulting to the page bundle's folder name.
 
   Each item is a dict with "name", "full", "thumb" (absolute URLs under
-  params.albums.baseURL), "width", "height", "thumbWidth", "thumbHeight",
+  params.photos.baseURL), "width", "height", "thumbWidth", "thumbHeight",
   and "date" (time.Time, or false if the capture date is unknown).
 */ -}}
 {{- $album := .Params.album | default .File.ContentBaseName }}
 {{- $items := slice }}
 {{- with index hugo.Data.albums $album }}
-  {{- $base := strings.TrimSuffix "/" (site.Params.albums.baseURL | default "") }}
+  {{- $base := strings.TrimSuffix "/" (site.Params.photos.baseURL | default "") }}
   {{- if not $base }}
-    {{- errorf "params.albums.baseURL must be set in hugo.toml to show album %q" $album }}
+    {{- errorf "params.photos.baseURL must be set in hugo.toml to show album %q" $album }}
   {{- end }}
   {{- range .photos }}
     {{- $date := false }}

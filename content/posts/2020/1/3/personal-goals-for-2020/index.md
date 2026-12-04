@@ -2,13 +2,13 @@
 title: "Personal Goals for 2020"
 date: 2020-01-03
 cover:
-  image: "images/IMG_0203.jpg"
+  image: "IMG_0203.jpg"
   hiddenInSingle: true
 categories: ["Life"]
 tags: ["goals", "golf", "weight-loss"]
 ---
 
-![](images/IMG_0203.jpg)
+![](IMG_0203.jpg)
 
 I always thought to myself, “Yeah, I have goals…” But I never wrote them down, or told anybody about them, or really thought much about it. I mean, there were big things I knew I wanted to do… get married, graduate from grad school, get a job, etc. But I never really thought about it on a yearly or monthly basis, “What’s the thing that I need to be doing right now?”
 

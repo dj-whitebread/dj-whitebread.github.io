@@ -5,7 +5,7 @@ categories: ["Travel"]
 tags: ["tour-du-mont-blanc", "hiking", "europe"]
 ---
 
-![](images/IMG_4841.jpg)
+![](IMG_4841.jpg)
 
 Day 2 started well. Generally we had our nutrition better situated and our water plan was better (definitely both could be better). Amazing views crossing the Col de Bonhomme.
 
@@ -23,6 +23,6 @@ And for what it’s worth, stage 2 was the hardest, so at least we checked that 
 
 Took a lot of pictures yesterday, they should all be in the shared album. A few samples are on this post. [https://www.icloud.com/sharedalbum/#B105oqs3qlprcQ](https://www.icloud.com/sharedalbum/#B105oqs3qlprcQ)
 
-![](images/IMG_4833.jpg)
+![](IMG_4833.jpg)
 
-![](images/IMG_4797.jpg)
+![](IMG_4797.jpg)

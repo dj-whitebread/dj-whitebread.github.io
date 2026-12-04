@@ -5,7 +5,7 @@ categories: ["Life"]
 tags: ["austin", "cats"]
 ---
 
-![](images/IMG_0012.jpg)
+![](IMG_0012.jpg)
 
 We’re back in Austin. We won’t be headed back to Baton Rouge to live until September. The trip back is always an ordeal, and GiGi was very sleepy last night after we got back.
 

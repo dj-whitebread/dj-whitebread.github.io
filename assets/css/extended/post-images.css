@@ -4,3 +4,9 @@
   aspect-ratio: 16 / 9;
   object-fit: cover;
 }
+
+/* Post images carry width/height attributes (from data/post_images.json);
+   keep their aspect ratio when max-width scales them down. */
+.md-content img {
+  height: auto;
+}

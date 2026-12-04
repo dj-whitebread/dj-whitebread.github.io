@@ -1,22 +1,22 @@
 ---
 name: publish-album
-description: 'Publish or update a photo album on djwhitebread.com from a folder under photos/. Use when the user says "publish new album <name>", "publish album <name>", "add photo album", "update album <name>", or adds photos to photos/<name>/. Uploads photos to Cloudflare R2, writes the album manifest and content page, verifies the build, and commits/pushes.'
-argument-hint: '<album folder name under photos/>'
+description: 'Publish or update a photo album on djwhitebread.com from a folder under photos/albums/. Use when the user says "publish new album <name>", "publish album <name>", "add photo album", "update album <name>", or adds photos to photos/albums/<name>/. Uploads photos to Cloudflare R2, writes the album manifest and content page, verifies the build, and commits/pushes.'
+argument-hint: '<album folder name under photos/albums/>'
 ---
 
 # Publish a Photo Album
 
 Album photos are **never committed to git**. Originals live in the gitignored
-`photos/<folder>/`; [scripts/publish_album.py](../../../scripts/publish_album.py)
-resizes them, uploads them to Cloudflare R2 (served from `params.albums.baseURL`
+`photos/albums/<folder>/`; [scripts/publish_album.py](../../../scripts/publish_album.py)
+resizes them, uploads them to Cloudflare R2 (served from `params.photos.baseURL`
 in `hugo.toml`), and writes `data/albums/<slug>.json`. Hugo renders
 `content/albums/<slug>/index.md` using that manifest.
 
 ## Procedure
 
 ### 1. Resolve the album
-- `<folder>` is the user's name. Find `photos/<folder>/` (match case-insensitively
-  if needed). If missing, list the folders in `photos/` and ask which one.
+- `<folder>` is the user's name. Find `photos/albums/<folder>/` (match case-insensitively
+  if needed). If missing, list the folders in `photos/albums/` and ask which one.
 - Confirm it contains `.jpg`, `.jpeg`, `.png` or `.webp` files. HEIC isn't supported:
   ask the user to export as JPEG.
 - `<slug>`: lowercase `<folder>`, with spaces/underscores replaced by hyphens and other
@@ -39,7 +39,7 @@ Ask in one form, with defaults:
 
 ### 4. Upload and generate the manifest
 ```sh
-scripts/publish_album.py photos/<folder> --album <slug>
+scripts/publish_album.py photos/albums/<folder> --album <slug>
 ```
 The script skips files already in R2 that haven't changed, so re-running it is safe.
 It prints how many photos were processed and uploaded.
@@ -58,7 +58,7 @@ coverPhoto: "<cover filename>"   # omit this line if no cover was chosen
 ```
 
 ### 6. Verify
-- **Images are live:** read `baseURL` from `[params.albums]` in `hugo.toml`, then
+- **Images are live:** read `baseURL` from `[params.photos]` in `hugo.toml`, then
   `curl -s -o /dev/null -w "%{http_code}"` the `thumb` and `full` URLs of the first
   photo in the manifest. Both must return `200`.
 - **Build:** run `hugo --minify -d "$(mktemp -d)"`. It must succeed, with no
