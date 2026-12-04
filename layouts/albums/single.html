@@ -1,0 +1,58 @@
+{{- define "main" }}
+{{- $photos := partialCached "album/photos.html" . .Path }}
+<article class="post-single album">
+  <header class="post-header">
+    {{- partial "breadcrumbs.html" . }}
+    <h1 class="post-title">{{ .Title }}</h1>
+    {{- with .Description }}
+    <div class="post-description">{{ . }}</div>
+    {{- end }}
+    <div class="post-meta">
+      {{- $dates := slice }}
+      {{- range $photos }}{{ with .date }}{{ $dates = $dates | append . }}{{ end }}{{ end }}
+      {{- with $dates }}
+      {{- $first := index . 0 }}
+      {{- $last := index . (sub (len .) 1) }}
+      {{- if eq ($first.Format "2006-01-02") ($last.Format "2006-01-02") }}
+      <span>{{ $first.Format "January 2, 2006" }}</span>
+      {{- else }}
+      <span>{{ $first.Format "January 2" }} – {{ $last.Format "January 2, 2006" }}</span>
+      {{- end }}&nbsp;·&nbsp;
+      {{- end }}
+      <span>{{ len $photos }} photo{{ if ne (len $photos) 1 }}s{{ end }}</span>
+    </div>
+  </header>
+
+  {{- with .Content }}
+  <div class="post-content md-content">{{ . }}</div>
+  {{- end }}
+
+  <ul class="album-gallery">
+    {{- range $i, $p := $photos }}
+    {{- $caption := "" }}
+    {{- with $p.date }}{{ $caption = .Format "January 2, 2006 · 3:04 PM" }}{{ end }}
+    <li>
+      <a class="album-thumb" href="{{ $p.full }}" data-caption="{{ $caption }}"
+        data-width="{{ $p.width }}" data-height="{{ $p.height }}">
+        <img src="{{ $p.thumb }}" width="{{ $p.thumbWidth }}" height="{{ $p.thumbHeight }}"
+          alt="{{ $.Title }} photo {{ add $i 1 }}{{ with $caption }}, {{ . }}{{ end }}" loading="lazy" decoding="async">
+      </a>
+    </li>
+    {{- end }}
+  </ul>
+</article>
+
+<dialog class="lightbox" aria-label="Photo viewer">
+  <button type="button" class="lightbox-close" aria-label="Close" data-action="close">&times;</button>
+  <button type="button" class="lightbox-nav lightbox-prev" aria-label="Previous photo" data-action="prev">&#8249;</button>
+  <figure class="lightbox-figure">
+    <img class="lightbox-img" src="" alt="">
+    <figcaption class="lightbox-caption"></figcaption>
+  </figure>
+  <button type="button" class="lightbox-nav lightbox-next" aria-label="Next photo" data-action="next">&#8250;</button>
+</dialog>
+
+{{- with resources.Get "js/album-lightbox.js" | minify | fingerprint }}
+<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>
+{{- end }}
+{{- end }}

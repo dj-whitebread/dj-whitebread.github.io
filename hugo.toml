@@ -25,6 +25,10 @@ buildExpired = false
   ShowRssButtonInSectionTermList = true
   ShowToc = true
 
+  # Album photos are hosted on Cloudflare R2 (see scripts/publish_album.py).
+  [params.albums]
+    baseURL = 'https://photos.djwhitebread.com'
+
   [params.label]
     text = 'dj whitebread'
     icon = 'images/logo-mark.png'
@@ -67,3 +71,9 @@ buildExpired = false
   name = 'Categories'
   url = '/categories/'
   weight = 30
+
+[[menu.main]]
+  identifier = 'albums'
+  name = 'Photo Albums'
+  url = '/albums/'
+  weight = 40

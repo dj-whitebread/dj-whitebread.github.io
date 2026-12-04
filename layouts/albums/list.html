@@ -1,0 +1,31 @@
+{{- define "main" }}
+<header class="page-header">
+  {{- partial "breadcrumbs.html" . }}
+  <h1>{{ .Title }}</h1>
+  {{- with .Description }}
+  <div class="post-description">{{ . | markdownify }}</div>
+  {{- end }}
+</header>
+
+{{- with .Content }}
+<div class="post-content md-content">{{ . }}</div>
+{{- end }}
+
+<div class="album-grid">
+  {{- range .RegularPages }}
+  {{- $photos := partialCached "album/photos.html" . .Path }}
+  <a class="album-card" href="{{ .RelPermalink }}" aria-label="{{ .Title }} album">
+    {{- with partial "album/cover.html" . }}
+    <img class="album-card-cover" src="{{ .full }}" width="{{ .width }}" height="{{ .height }}"
+      alt="" loading="lazy" decoding="async">
+    {{- end }}
+    <div class="album-card-body">
+      <h2 class="album-card-title">{{ .Title }}</h2>
+      <span class="album-card-meta">
+        {{- .Date | time.Format "January 2006" }} · {{ len $photos }} photo{{ if ne (len $photos) 1 }}s{{ end -}}
+      </span>
+    </div>
+  </a>
+  {{- end }}
+</div>
+{{- end }}

@@ -3,3 +3,7 @@
 public/
 resources/_gen/
 .vscode/
+
+# Original album photos (published to Cloudflare R2 via scripts/publish_album.py)
+/photos/
+.env

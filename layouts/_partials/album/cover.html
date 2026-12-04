@@ -1,0 +1,17 @@
+{{- /* Returns the cover photo (see album/photos.html) for an album page: the
+       photo named by the `coverPhoto` front matter param, or the first photo. */ -}}
+{{- $photos := partialCached "album/photos.html" . .Path }}
+{{- $cover := false }}
+{{- with .Params.coverPhoto }}
+  {{- $want := path.BaseName . }}
+  {{- range $photos }}
+    {{- if and (not $cover) (eq .name $want) }}{{ $cover = . }}{{ end }}
+  {{- end }}
+  {{- if not $cover }}
+    {{- warnf "Album %q: coverPhoto %q not found, falling back to first photo" $.Title . }}
+  {{- end }}
+{{- end }}
+{{- if and (not $cover) $photos }}
+  {{- $cover = index $photos 0 }}
+{{- end }}
+{{- return $cover }}
