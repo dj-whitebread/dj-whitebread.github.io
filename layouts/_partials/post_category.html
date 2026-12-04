@@ -1,0 +1,6 @@
+{{- /* Category link(s) shown in a post's header meta line, e.g. "December 3, 2026 · 1 min · Travel". */ -}}
+{{- with .GetTerms "categories" -}}
+  &nbsp;·&nbsp;<span class="post-category">
+    {{- range $i, $c := . }}{{ if $i }}, {{ end }}<a href="{{ $c.RelPermalink }}">{{ $c.LinkTitle }}</a>{{ end -}}
+  </span>
+{{- end -}}
