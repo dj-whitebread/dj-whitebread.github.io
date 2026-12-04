@@ -2,7 +2,7 @@
 title: "Our European Workcation"
 date: 2025-07-17
 categories: ["Travel"]
-tags: ["europe", "work", "conferences", "cycling"]
+tags: ["europe", "work", "conferences", "cycling", "tour-de-france"]
 ---
 
 ![](IMG_0425.jpeg)
@@ -22,3 +22,5 @@ Small villages and towns in the UK are just absolutely lovely. Also, Lille is gr
 ![](IMG_0836.jpeg)
 
 ![](IMG_0866.jpeg)
+
+See all the pictures in the [England-Lille-Tour De France-Brussels album](https://djwhitebread.com/albums/england-lille-tour-de-france-brussels/).
