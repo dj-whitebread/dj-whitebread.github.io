@@ -1,6 +1,8 @@
 ---
 title: "It's December... but finally, Spain pictures!"
 date: 2026-12-03
+cover:
+  image: "IMG_1974.jpeg"
 categories: ["Travel"]
 tags: ["spain", "photos", "site-news"]
 ---
