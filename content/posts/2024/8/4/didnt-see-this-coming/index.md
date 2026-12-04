@@ -1,6 +1,8 @@
 ---
 title: "Didn’t see this coming"
 date: 2024-08-04
+categories: ["Travel"]
+tags: ["tour-du-mont-blanc", "europe"]
 ---
 
 ![](images/IMG_5177.jpg)

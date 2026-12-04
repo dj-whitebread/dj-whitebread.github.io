@@ -1,6 +1,8 @@
 ---
 title: "First kayak fish!"
 date: 2025-04-14
+categories: ["Outdoors"]
+tags: ["kayak", "fishing", "austin"]
 ---
 
 ![](images/IMG_5838.jpeg)

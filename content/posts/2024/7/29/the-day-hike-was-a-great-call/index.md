@@ -1,6 +1,8 @@
 ---
 title: "The day hike was a great call"
 date: 2024-07-29
+categories: ["Travel"]
+tags: ["tour-du-mont-blanc", "hiking", "europe"]
 ---
 
 ![](images/IMG_4931.jpg)

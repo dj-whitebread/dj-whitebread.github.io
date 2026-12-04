@@ -1,6 +1,8 @@
 ---
 title: "Starting the new year..."
 date: 2026-01-06
+categories: ["Outdoors"]
+tags: ["kayak", "fishing", "goals"]
 ---
 
 ![](images/IMG_1302.jpeg)

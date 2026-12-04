@@ -1,6 +1,8 @@
 ---
 title: "Well that was hard"
 date: 2024-07-26
+categories: ["Travel"]
+tags: ["tour-du-mont-blanc", "hiking", "europe"]
 ---
 
 Today was something else. The short version: we didn’t eat enough and probably didn’t have enough water. All things that can be fixed (former cyclist Taylor is judging current Taylor for making such a rookie mistake). The views were amazing, however. And honestly, I felt pretty great other than the last hour.

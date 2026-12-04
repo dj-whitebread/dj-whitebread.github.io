@@ -67,16 +67,24 @@ coverPhoto: "<cover filename>"   # omit this line if no cover was chosen
   per photo, and that `albums/index.html` links to `/albums/<slug>/`. Delete the
   temporary directory afterwards.
 
-### 7. Commit and push (if the user agreed)
-- Stage **only** `data/albums/<slug>.json` and `content/albums/<slug>/`. Leave
-  unrelated changes unstaged.
+### 7. Offer to tag a related blog post
+Look for posts in `content/posts/` that mention the album: a link to `/albums/<slug>/`,
+or the trip name in the title or body, especially recent ones. If you find any, ask
+whether to add the `photos` tag and the trip's place tag (e.g. `spain`) to their
+front matter `tags` list. Keep existing tags, and use lowercase, hyphenated
+names that match existing ones (see the `tags:` lines in other posts). Include
+these edits in the commit in the next step.
+
+### 8. Commit and push (if the user agreed)
+- Stage **only** `data/albums/<slug>.json`, `content/albums/<slug>/`, and any
+  posts tagged in step 7. Leave unrelated changes unstaged.
 - Run `git diff --cached --name-only`. It must not contain image files. If it
   does, unstage them and stop.
 - Commit message: `Add <Title> photo album (<N> photos)`, or for an update:
   `Update <Title> photo album (<N> photos)`.
 - `git push origin main`. GitHub Actions then rebuilds the site.
 
-### 8. Report
+### 9. Report
 Give the album URL (`https://djwhitebread.com/albums/<slug>/`), the photo count and
 date range, the cover used, how many images were uploaded vs unchanged, and the
 commit hash if pushed.

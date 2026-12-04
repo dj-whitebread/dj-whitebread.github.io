@@ -1,7 +1,11 @@
 ---
 title: "Here we are..."
 date: 2019-12-31
-coverImage: "3237D8C5-C506-419D-BA89-EC818338D34B.jpg"
+cover:
+  image: "images/3237D8C5-C506-419D-BA89-EC818338D34B.jpg"
+  hiddenInSingle: true
+categories: ["Life"]
+tags: ["year-in-review", "cats", "golf", "running", "mardi-gras"]
 ---
 
 Well, today is the last day of 2019, and it appears that I didn’t write anything here all year. It was an interesting year for various reasons. Some good, some bad.

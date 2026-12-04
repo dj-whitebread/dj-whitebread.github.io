@@ -1,6 +1,8 @@
 ---
 title: "Back with bread"
 date: 2025-05-27
+categories: ["Food"]
+tags: ["baking", "baton-rouge"]
 ---
 
 ![](images/IMG_5946.jpeg)

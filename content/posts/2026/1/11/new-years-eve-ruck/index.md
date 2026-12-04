@@ -1,7 +1,11 @@
 ---
 title: "New Year's Eve Ruck"
 date: 2026-01-11
-coverImage: "IMG_1266.jpeg"
+cover:
+  image: "images/IMG_1266.jpeg"
+  hiddenInSingle: true
+categories: ["Fitness"]
+tags: ["rucking", "austin"]
 ---
 
 On New Year’s Eve I decided I wanted to go walk 10 miles with 20lbs in my rucking backpack. I decided on a route that would take me down Far West and up Ladera Norte. If you aren’t familiar with Austin cycling, Ladera Norte is a pretty standard hill climb here in town. It’s very steep, and it provides a good challenge without having to ride out.

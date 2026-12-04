@@ -1,7 +1,11 @@
 ---
 title: "Biscuits done right"
 date: 2015-07-25
-coverImage: "img.jpg"
+cover:
+  image: "images/img.jpg"
+  hiddenInSingle: true
+categories: ["Food"]
+tags: ["baking", "biscuits", "breakfast"]
 ---
 
 I'm not sure if people remember my [biscuit fail post](http://djwhitebread.com/blog/2015/6/8/the-tale-of-the-failed-biscuits), but it had been a while since then and I hadn't had the opportunity to make biscuits lately. I decided I would make a fresh batch this weekend. I also had some buttermilk leftover from the [eggplant dish](http://djwhitebread.com/blog/2015/7/22/the-amazing-eggplant), so this seemed like the perfect opportunity.

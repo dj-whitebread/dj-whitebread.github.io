@@ -1,6 +1,8 @@
 ---
 title: "Finally had to do something"
 date: 2015-09-28
+categories: ["Fitness"]
+tags: ["weight-loss", "cycling"]
 ---
 
 I hope people have enjoyed my posts about baking stuff. Unfortunately those will be the last ones of that sort for a while.

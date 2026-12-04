@@ -1,6 +1,8 @@
 ---
 title: "Back to Austin"
 date: 2025-06-10
+categories: ["Life"]
+tags: ["austin", "cats"]
 ---
 
 ![](images/IMG_0012.jpg)

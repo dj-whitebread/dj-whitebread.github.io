@@ -1,6 +1,8 @@
 ---
 title: "Back to Baton Rouge"
 date: 2025-05-12
+categories: ["Life"]
+tags: ["baton-rouge", "cats", "fishing"]
 ---
 
 We’re back to Baton Rouge for a bit. The days leading up to us switching spots always stress me out, but once we get on the road, it’s crazy, but all that stress just goes away. We got the cats in the cage as soon as we woke up, so that made the process less stressful as well. The drive was good, and it’s always good to be back in Louisiana to spend time with our family and friends.

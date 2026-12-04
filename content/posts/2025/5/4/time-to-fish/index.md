@@ -1,6 +1,8 @@
 ---
 title: "Time to fish!"
 date: 2025-05-05
+categories: ["Outdoors"]
+tags: ["kayak", "fishing", "austin"]
 ---
 
 I will post a recap of NI Connect over on LinkedIn, but with that in the rearview mirror, and us heading back to Baton Rouge next weekend, Sunday was the one chance I was going to have get out on the kayak.

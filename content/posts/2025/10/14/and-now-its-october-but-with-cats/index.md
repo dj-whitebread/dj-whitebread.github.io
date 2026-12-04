@@ -1,6 +1,8 @@
 ---
 title: "And now it's October... but with cats!"
 date: 2025-10-15
+categories: ["Life"]
+tags: ["cats", "baton-rouge"]
 ---
 
 As we are about to head back to Austin for a few weeks, I wanted to take a minute to highlight one of the things that really brings me joy. One of the great things about our neighborhood in Baton Rouge is all the cats. And for the most part, a lot of them are very friendly. Today I wanted to talk about all my cat friends.

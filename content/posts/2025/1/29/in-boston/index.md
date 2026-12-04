@@ -1,6 +1,8 @@
 ---
 title: "In Boston"
 date: 2025-01-30
+categories: ["Travel"]
+tags: ["work"]
 ---
 
 I’m in Boston for a few days for a work meeting. When I have traveled for work in the past it’s almost been exclusively overseas, so it was always at least 5 days if not seven or more. This trip is two nights… fly up, meet, come home. Not bad. I would like to make it back up here at some point as a tourist.

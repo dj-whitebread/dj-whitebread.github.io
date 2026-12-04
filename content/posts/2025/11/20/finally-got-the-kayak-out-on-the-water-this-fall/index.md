@@ -1,6 +1,8 @@
 ---
 title: "Finally got the kayak out on the water this fall"
 date: 2025-11-21
+categories: ["Outdoors"]
+tags: ["kayak", "fishing", "austin"]
 ---
 
 I had the best of plans to get out on the water in my kayak to do some fishing, but a case of food poisoning ruined that a few weeks ago. But with our upcoming trip back to Baton Rouge for the holidays, that left one weekend to get out and try to catch some fish, and I was excited to bring the kayak to Cypress Creek park on Lake Travis to see what I could find.

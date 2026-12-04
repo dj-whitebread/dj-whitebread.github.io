@@ -1,6 +1,8 @@
 ---
 title: "First trips in the kayak!"
 date: 2025-02-17
+categories: ["Outdoors"]
+tags: ["kayak", "fishing"]
 ---
 
 ![](images/IMG_5692.jpeg)

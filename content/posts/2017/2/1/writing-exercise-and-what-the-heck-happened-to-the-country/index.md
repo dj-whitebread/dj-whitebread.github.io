@@ -1,7 +1,10 @@
 ---
 title: "Writing, exercise, and what the heck happened to the country?"
 date: 2017-02-02
-coverImage: "IMG_3923.jpg"
+cover:
+  image: "images/IMG_3923.jpg"
+categories: ["Life"]
+tags: ["weight-loss", "site-news"]
 ---
 
 It's been a while since I fired up the ol'blog. November of 2015, in fact. Ah, those were simpler times. I had just discovered that you can sous vide a pork shoulder and make it taste like it came out of a smoker. I had just started singing in the choir at church. Oh, and the president wasn't a fascist narcissist with a white supremacist as one of his main advisors. Good times.

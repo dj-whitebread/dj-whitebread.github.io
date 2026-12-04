@@ -1,6 +1,8 @@
 ---
 title: "Motor Deploy System Finished, Car Rack Success, and more!"
 date: 2025-02-04
+categories: ["Outdoors"]
+tags: ["kayak", "kayak-rigging"]
 ---
 
 \[caption id="" align="alignnone" width="5712"\]![ The PWR129 stripped down on top of the Bronco Sport. ](images/IMG_5662.jpeg) The PWR129 stripped down on top of the Bronco Sport. \[/caption\]

@@ -1,7 +1,11 @@
 ---
 title: "Restarting Again"
 date: 2015-05-31
-coverImage: "img.jpg"
+cover:
+  image: "images/img.jpg"
+  hiddenInSingle: true
+categories: ["Life"]
+tags: ["site-news"]
 ---
 
 Welcome to djwhitebread.com 3.0. Carrie has been telling recently that I should start a "lifestyle blog." Apparently, these are a _thing._ Fair enough.

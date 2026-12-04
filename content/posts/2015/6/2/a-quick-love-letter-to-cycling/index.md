@@ -1,7 +1,10 @@
 ---
 title: "A quick love letter to cycling..."
 date: 2015-06-03
-coverImage: "img.jpg"
+cover:
+  image: "images/img.jpg"
+categories: ["Fitness"]
+tags: ["cycling"]
 ---
 
 A few years ago I basically gave up bike riding. After having spent several years racing on and off, I had spent the better part of 2 years spending a lot of time on the bike, I got thin, got fit, and then decided that I was just tired of it.

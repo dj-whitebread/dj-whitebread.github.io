@@ -1,6 +1,8 @@
 ---
 title: "Continued progress on the kayak"
 date: 2025-01-27
+categories: ["Outdoors"]
+tags: ["kayak", "kayak-rigging"]
 ---
 
 ![](images/IMG_5643.jpeg)

@@ -1,6 +1,8 @@
 ---
 title: "Most intense running week so far"
 date: 2025-03-24
+categories: ["Fitness"]
+tags: ["running"]
 ---
 
 This week was definitely the most intense week I’ve had running so far. It started out Monday with a threshold workout. It was basically 15 minutes at the race pace, which the Garmin figured was right at my lactate threshold.

@@ -1,6 +1,8 @@
 ---
 title: "Trees"
 date: 2025-05-19
+categories: ["Life"]
+tags: ["baton-rouge"]
 ---
 
 ![](images/IMG_5918.jpg)

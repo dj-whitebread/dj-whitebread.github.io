@@ -1,6 +1,8 @@
 ---
 title: "In Baton Rouge"
 date: 2026-09-14
+categories: ["Life"]
+tags: ["baton-rouge", "football", "crossfit", "spain"]
 ---
 
 We made it to Baton Rouge last week, and we had a good bit of things going on, so it has taken a minute to get settled. I think this week we will be able to get into our routine.

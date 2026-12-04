@@ -1,6 +1,8 @@
 ---
 title: "The tale of the failed biscuits"
 date: 2015-06-08
+categories: ["Food"]
+tags: ["baking", "biscuits", "breakfast"]
 ---
 
 Many people know that I really enjoy a good biscuit. Several years ago I decided that Bisquick couldn't be that hard to produce, and decided to look up some good biscuit recipes on the internet. I wanted a completely-from-scratch biscuit. It had to start with all standard ingredients that we would normally have around the house (e.g. flour, butter, salt, etc.) and be relatively straight-forward to produce (i.e. I didn't want to have to spend 2 hours making biscuits).

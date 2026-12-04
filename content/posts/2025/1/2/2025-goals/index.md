@@ -1,6 +1,8 @@
 ---
 title: "2025 Goals"
 date: 2025-01-02
+categories: ["Life"]
+tags: ["goals", "weight-loss", "running", "kayak"]
 ---
 
 \[caption id="" align="alignnone" width="4032"\]![ Me in front of a palace in Vienna, Austria. I was lucky enough to get to go on a quick trip to Austria for work this year. ](images/IMG_5366.jpeg) Me in front of a palace in Vienna, Austria. I was lucky enough to get to go on a quick trip to Austria for work this year. \[/caption\]

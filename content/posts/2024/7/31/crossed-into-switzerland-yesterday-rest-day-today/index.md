@@ -1,6 +1,8 @@
 ---
 title: "Crossed into Switzerland yesterday, rest day today"
 date: 2024-07-31
+categories: ["Travel"]
+tags: ["tour-du-mont-blanc", "hiking", "europe"]
 ---
 
 ![](images/IMG_5026.jpg)

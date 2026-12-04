@@ -1,6 +1,8 @@
 ---
 title: "Back to Austin"
 date: 2025-03-31
+categories: ["Life"]
+tags: ["austin", "cats", "running"]
 ---
 
 Today we transitioned back to Austin. The transition days are always stressful, but today’s was pretty seamless, honestly. The cats did well in the car, and we made it back in 7 hours flat with a stop for gas and lunch.

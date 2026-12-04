@@ -1,6 +1,8 @@
 ---
 title: "Electrolytes... it's what plants crave"
 date: 2025-06-03
+categories: ["Fitness"]
+tags: ["running", "summer-heat"]
 ---
 
 Every year when the heat sets in, I feel like one of us learns the lesson the hard way that you have to a) hydrate appropriately and b) get enough electrolytes. This year was apparently my turn.

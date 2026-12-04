@@ -1,6 +1,8 @@
 ---
 title: "Day 2 was great… until it wasn’t 🤣"
 date: 2024-07-28
+categories: ["Travel"]
+tags: ["tour-du-mont-blanc", "hiking", "europe"]
 ---
 
 ![](images/IMG_4841.jpg)

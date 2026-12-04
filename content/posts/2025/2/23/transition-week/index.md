@@ -1,6 +1,8 @@
 ---
 title: "Transition week"
 date: 2025-02-24
+categories: ["Life"]
+tags: ["baton-rouge", "cats", "mardi-gras"]
 ---
 
 \[caption id="" align="alignnone" width="4032"\]![ GiGi needed extra snuggles the morning after driving to Baton Rouge. ](images/camphoto_1804928587.jpeg) GiGi needed extra snuggles the morning after driving to Baton Rouge. \[/caption\]

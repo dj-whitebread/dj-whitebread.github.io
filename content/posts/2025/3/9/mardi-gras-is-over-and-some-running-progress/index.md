@@ -1,6 +1,8 @@
 ---
 title: "Mardi Gras is over, and some running progress"
 date: 2025-03-09
+categories: ["Life"]
+tags: ["mardi-gras", "new-orleans", "running"]
 ---
 
 \[caption id="" align="alignnone" width="5712"\]![ One of the floats in Orpheus ](images/IMG_5734.jpeg) One of the floats in Orpheus \[/caption\]

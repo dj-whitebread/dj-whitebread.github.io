@@ -1,6 +1,8 @@
 ---
 title: "It's December... but finally, Spain pictures!"
 date: 2026-12-03
+categories: ["Travel"]
+tags: ["spain", "photos", "site-news"]
 ---
 
 It's December, and it seems like every blog post I've made this year has just been some shocked notion of the passage of time.

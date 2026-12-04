@@ -1,7 +1,11 @@
 ---
 title: "Tour Du Mont Blanc here we come!"
 date: 2024-07-19
-coverImage: "IMG_4574.jpeg"
+cover:
+  image: "images/IMG_4574.jpeg"
+  hiddenInSingle: true
+categories: ["Travel"]
+tags: ["tour-du-mont-blanc", "hiking", "europe", "cats"]
 ---
 
 \[caption id="" align="alignnone" width="4032"\]![ Henri (the black one) and GiGi (the gray one) relax in a rare moment of snuggling that didn’t lead to fighting. We’ll miss our kitties on our trip, but they’re in good hands! ](images/IMG_4574.jpeg) Henri (the black one) and GiGi (the gray one) relax in a rare moment of snuggling that didn’t lead to fighting. We’ll miss our kitties on our trip, but they’re in good hands! \[/caption\]

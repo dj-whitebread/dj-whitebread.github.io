@@ -1,7 +1,10 @@
 ---
 title: "A meal of experiments for friends"
 date: 2015-06-15
-coverImage: "img.jpg"
+cover:
+  image: "images/img.jpg"
+categories: ["Food"]
+tags: ["sous-vide", "entertaining"]
 ---
 
 I have wanted to sous vide steak for a while. It seemed like something that didn't make sense for a random Tuesday, and Carrie's not a big steak fan anyway. With Carrie out of town this weekend I invited some of my old UT Cycling team friends over for supper, to catch up, and to play some video games.

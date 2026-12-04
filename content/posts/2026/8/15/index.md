@@ -1,6 +1,8 @@
 ---
 title: "And there goes half of August"
 date: 2026-08-15
+categories: ["Fitness"]
+tags: ["cycling", "running", "crossfit", "movies"]
 ---
 
 Wow, we're already through August. I was having a conversation with some friends about how it's so silly to have commentary about the passing of time like that. But yet, here I am, making silly statements. The last two weeks have been relatively chill, which is nice. 

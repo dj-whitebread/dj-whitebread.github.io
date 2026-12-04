@@ -1,6 +1,8 @@
 ---
 title: "Jackson, WY, friends, mountains... and a bear!"
 date: 2025-06-22
+categories: ["Travel"]
+tags: ["national-parks"]
 ---
 
 ![](images/IMG_0182.jpeg)

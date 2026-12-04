@@ -1,6 +1,8 @@
 ---
 title: "Calling an audible for a short hike"
 date: 2024-07-29
+categories: ["Travel"]
+tags: ["tour-du-mont-blanc", "hiking", "europe"]
 ---
 
 ![](images/IMG_4865.jpg)

@@ -1,6 +1,8 @@
 ---
 title: "Weekends are too short"
 date: 2025-04-21
+categories: ["Life"]
+tags: ["work", "running"]
 ---
 
 \[caption id="" align="alignnone" width="4032"\]![ Carrie and I at Sherwood Forrest Faire ](images/IMG_5848.jpeg) Carrie and I at Sherwood Forrest Faire \[/caption\]

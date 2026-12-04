@@ -1,7 +1,11 @@
 ---
 title: "Baby Back Ribs in the sous vide"
 date: 2017-03-11
-coverImage: "IMG_4041.jpg"
+cover:
+  image: "images/IMG_4041.jpg"
+  hiddenInSingle: true
+categories: ["Food"]
+tags: ["sous-vide", "bbq-and-grilling"]
 ---
 
 I have had good success with the pork shoulder in the sous vide, and I was curious how baby back ribs would turn out. It seemed like it would work without requiring as much time in the sous vide (the shoulder takes a 24 hour dip in the bath). So I used the [pork shoulder recipe](https://www.chefsteps.com/activities/smokerless-smoked-pork-shoulder) at [chef steps.com](https://www.chefsteps.com) as a starting point. (Funny side note, in just looking this up I saw that they actually have a [baby back rib recipe](https://www.chefsteps.com/activities/smokerless-smoked-ribs-incredible-barbecue-no-smoker-required). It varies slightly from what I did, so I may have to give this another try.)

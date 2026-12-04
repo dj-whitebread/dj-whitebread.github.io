@@ -1,6 +1,8 @@
 ---
 title: "Our European Workcation"
 date: 2025-07-17
+categories: ["Travel"]
+tags: ["europe", "work", "conferences", "cycling"]
 ---
 
 ![](images/IMG_0425.jpeg)

@@ -1,7 +1,10 @@
 ---
 title: "A new breakfast pastry experiment"
 date: 2015-09-01
-coverImage: "img.jpg"
+cover:
+  image: "images/img.jpg"
+categories: ["Food"]
+tags: ["baking", "breakfast"]
 ---
 
 I love big breakfast. It's just a thing I got from my parents. This past Sunday morning, I was up early and wanted to make something different. I have done biscuits more times that I can count, I had just done waffles a few weeks ago (and they take forever), so I was looking for something different.

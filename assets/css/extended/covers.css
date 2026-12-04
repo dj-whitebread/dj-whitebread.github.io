@@ -1,0 +1,6 @@
+/* Keep post cover images on list pages a consistent, compact banner shape;
+   single post pages still show the full image. */
+.post-entry .entry-cover img {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}

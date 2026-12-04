@@ -1,7 +1,10 @@
 ---
 title: "The Amazing Eggplant"
 date: 2015-07-24
-coverImage: "img.jpg"
+cover:
+  image: "images/img.jpg"
+categories: ["Food"]
+tags: ["garden", "entertaining"]
 ---
 
 We had some friends over for dinner this past weekend, and we decided that this was a great time to cook up the several eggplant we had hanging out in the garden. Wanting a different take on the purple nightshade I turned to [Plenty](http://smile.amazon.com/Plenty-Vibrant-Vegetable-Recipes-Ottolenghi/dp/1452101248/ref=sr_1_1?ie=UTF8&qid=1437578970&sr=8-1&keywords=plenty+cookbook&pebp=1437578973465&perid=1QM02AV9M5WPV19PRFCH) by [Yotam Ottolenghi](https://en.wikipedia.org/wiki/Yotam_Ottolenghi). The recipe we found was a eggplant tricolore, a take on an Italian classic. It turned out fantastic.

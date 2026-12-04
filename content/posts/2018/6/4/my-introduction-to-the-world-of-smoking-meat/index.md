@@ -1,7 +1,11 @@
 ---
 title: "My Introduction to the World of Smoking Meat"
 date: 2018-06-05
-coverImage: "BrandNewSmoker.jpg"
+cover:
+  image: "images/BrandNewSmoker.jpg"
+  hiddenInSingle: true
+categories: ["Food"]
+tags: ["bbq-and-grilling", "goals"]
 ---
 
 One of my goals for the year was to learn how to smoke a brisket. True, wood-fired barbecue is one of the main culinary traditions of Central Texas, especially barbecuing beef brisket. The time had finally come for me to get an offset smoker, a "stick-burner" as they are called, and start this journey into a new cooking genre. Three weeks ago, I (along with some help getting it home from my fellow National Instruments Meat Guild members) acquired an Old Country BBQ Pits Pecos:

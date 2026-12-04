@@ -1,6 +1,8 @@
 ---
 title: "Today we start hiking…"
 date: 2024-07-26
+categories: ["Travel"]
+tags: ["tour-du-mont-blanc", "hiking", "europe"]
 ---
 
 ![](images/IMG_4714.jpg)

@@ -1,6 +1,8 @@
 ---
 title: "Half marathon in the books"
 date: 2025-10-27
+categories: ["Fitness"]
+tags: ["running"]
 ---
 
 ![](images/IMG_1059.jpg)

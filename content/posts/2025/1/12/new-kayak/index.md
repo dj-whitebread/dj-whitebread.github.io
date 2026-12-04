@@ -1,6 +1,8 @@
 ---
 title: "The Kayak has arrived!"
 date: 2025-01-12
+categories: ["Outdoors"]
+tags: ["kayak", "kayak-rigging"]
 ---
 
 \[caption id="" align="alignnone" width="4032"\]![ The Bonafide PWR 129 right after I got it home. ](images/IMG_5593.jpeg) The Bonafide PWR 129 right after I got it home. \[/caption\]

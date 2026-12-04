@@ -1,7 +1,10 @@
 ---
 title: "First two days in Romania"
 date: 2015-06-23
-coverImage: "img.jpg"
+cover:
+  image: "images/img.jpg"
+categories: ["Travel"]
+tags: ["europe", "work"]
 ---
 
 First off, let me say how much I love Lufthansa. They give you food on short, regional flights. I appreciate that. And it's real food, with hearty bread. The picture on the right I think is Budapest, as the captain mentioned we'd be flying over it shortly, and this was the biggest thing out the window at that time.

@@ -1,6 +1,8 @@
 ---
 title: "Getting Healthy Update"
 date: 2015-10-29
+categories: ["Fitness"]
+tags: ["weight-loss"]
 ---
 
 So it's been about a month since I first posted about this. Good progress was made. While that first week was brutal, I felt much better the second week and the weight continued to fall off. I was at 211 going into the wedding, and my tux and vest fit. The pants were a little snug, but nothing uncomfortable. 

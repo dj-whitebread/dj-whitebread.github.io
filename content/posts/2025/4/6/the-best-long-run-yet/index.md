@@ -1,6 +1,8 @@
 ---
 title: "The best long run yet"
 date: 2025-04-07
+categories: ["Fitness"]
+tags: ["running", "crossfit"]
 ---
 
 When I went to run yesterday I was expecting a 53 minute run. But the Garmin had updated my suggested workouts overnight, so I had a 1 hour 6 minute run waiting for me.

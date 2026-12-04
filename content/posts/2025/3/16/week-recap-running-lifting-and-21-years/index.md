@@ -1,6 +1,8 @@
 ---
 title: "Week recap: running, lifting, and 21 years!"
 date: 2025-03-17
+categories: ["Fitness"]
+tags: ["running", "crossfit"]
 ---
 
 This week was my first full week of working out that I’ve had in quite some time. I did take one day where I went for a long walk instead of doing a run, but I was really sore from the Bulgarian split squats that I did the day before, and I think it was the right call.

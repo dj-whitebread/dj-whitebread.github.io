@@ -1,6 +1,8 @@
 ---
 title: "Middle of Mardi Gras Weekend"
 date: 2025-03-03
+categories: ["Life"]
+tags: ["mardi-gras", "new-orleans", "baton-rouge"]
 ---
 
 This post will be short. We’re deep into Mardi Gras activities. We headed back to Baton Rouge this evening as we are both working tomorrow, and then we’ll head back to New Orleans in the evening for Orpheus and to watch Rex on Mardi Gras morning.

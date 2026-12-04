@@ -1,6 +1,8 @@
 ---
 title: "We are done!"
 date: 2024-08-02
+categories: ["Travel"]
+tags: ["tour-du-mont-blanc", "hiking", "europe"]
 ---
 
 ![](images/IMG_5149.jpg)

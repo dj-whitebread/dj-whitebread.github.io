@@ -1,6 +1,8 @@
 ---
 title: "Halfway through 2026"
 date: 2026-07-19
+categories: ["Life"]
+tags: ["year-in-review", "running", "crossfit", "fishing", "work"]
 ---
 
 It's already halfway through this year. A lot has gone on this year for Carrie and I, but it is surprising how quickly we got here. When we got back to Austin after being in Baton Rouge for Mardi Gras, it was just March, and here we are.

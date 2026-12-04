@@ -1,7 +1,10 @@
 ---
 title: "Our European Jaunt"
 date: 2015-07-17
-coverImage: "img.jpg"
+cover:
+  image: "images/img.jpg"
+categories: ["Travel"]
+tags: ["europe"]
 ---
 
 First of all, we had a great time. We stayed busy, and it was incredibly hot in Paris. But overall, it was great to see a few new places (for me at least), and as always great to see our friends living in Europe. 

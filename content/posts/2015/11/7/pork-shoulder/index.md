@@ -1,7 +1,11 @@
 ---
 title: "Pork Shoulder"
 date: 2015-11-07
-coverImage: "img.jpg"
+cover:
+  image: "images/img.jpg"
+  hiddenInSingle: true
+categories: ["Food"]
+tags: ["sous-vide", "bbq-and-grilling"]
 ---
 
 As anybody who has read my blog knows, I'm a big fan of cooking things sous vide. It's one of the best ways to get meat to be tender and juicy. Another place on the internet that loves sous vide is [chefsteps.com](https://www.chefsteps.com). I have been very intrigued by their [Smokerless Smoked Pork Shoulder](https://www.chefsteps.com/activities/smokerless-smoked-pork-shoulder) for a while (they also do a brisket, but the pork butt seemed like a safer first step).

@@ -1,7 +1,11 @@
 ---
 title: "Personal Goals for 2020"
 date: 2020-01-03
-coverImage: "IMG_0203.jpg"
+cover:
+  image: "images/IMG_0203.jpg"
+  hiddenInSingle: true
+categories: ["Life"]
+tags: ["goals", "golf", "weight-loss"]
 ---
 
 ![](images/IMG_0203.jpg)

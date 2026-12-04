@@ -1,6 +1,8 @@
 ---
 title: "No more free Austin weekends until October"
 date: 2026-08-26
+categories: ["Life"]
+tags: ["spain", "conferences", "work", "summer-heat"]
 ---
 
 And with last weekend gone, we are not going to have any more free weekends in Austin until mid-October. Now let me be clear, this is not a complaint. We have several fun things lined up over the next few weeks:

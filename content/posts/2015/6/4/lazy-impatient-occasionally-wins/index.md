@@ -1,6 +1,8 @@
 ---
 title: "Lazy + Impatient Occasionally Wins"
 date: 2015-06-04
+categories: ["Life"]
+tags: ["austin"]
 ---
 
 Today I experienced the future we were promised, a.k.a. [Amazon Prime Now](http://www.amazon.com/b/?node=10481056011). I wanted to try something out on my Mac that required a flash drive, and a coworker suggested a Kensington model with no silly moving plastic parts. I liked it, and decided to check Prime Now to see if they had it. 

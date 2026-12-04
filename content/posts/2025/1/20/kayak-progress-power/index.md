@@ -1,6 +1,8 @@
 ---
 title: "Kayak progress... power!"
 date: 2025-01-21
+categories: ["Outdoors"]
+tags: ["kayak", "kayak-rigging"]
 ---
 
 Today I had some time to work on the kayak. Last week when I posted I was still trying to figure out where to put the circuit breaker for the main motor circuit. You want it close to the power source, but there really wasn’t a good spot. I looked into some options of trying to create something, but it wasn’t panning out.
