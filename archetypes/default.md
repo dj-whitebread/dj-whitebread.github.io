@@ -11,4 +11,8 @@ tags: []
 # scripts/publish_post_images.py <this post's path> to upload them to R2.
 # cover:
 #   image: "beach.jpg"
+# Threads: after the post is live, scripts/publish_threads.py <this post's path>
+# shares this text, the cover image and a link to the post on Threads.
+# threads:
+#   text: "A short description for Threads."
 ---
