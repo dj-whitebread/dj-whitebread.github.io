@@ -7,6 +7,8 @@ cover:
   image: "COVER.jpeg"
 threads:
   text: "I set off today on my, now traditional, 10 mile NYE ruck. It was great, I'm tired, and other than almost getting hit by a car, it was pretty uneventful and a great way to end 2026. The full story on the blog:"
+  id: "18217586089364623"
+  url: "https://www.threads.com/@djwhitebread/post/DhowLnagPVb"
 ---
 
 Several years ago on NYE I decided on a whim to go for a walk to hit the December Apple Watch fitness challenge. At some point hitting the calorie number for the month turned into can I walk 10 miles that afternoon. I got the idea from a former NI employee that would go walk to the top of Mt. Bonnell every New Year. I did that, and then I just kept walking. When I got home, I was absolutely exhausted (I also played a round of golf that morning). I completed the challenge, and I think I was asleep by like 9:30 PM.
